@@ -1,5 +1,5 @@
 <div align="center">
-  <h1 style="color: #4CAF50;">🚀 Arlen-Spam-OTP</h1>
+  <h1 style="color: #4CAF50;">🚀 Renclouds-Spam-OTP</h1>
 </div>
 
 > **⚠️ PERINGATAN: Untuk Tujuan Edukasi dan Pengujian Keamanan Saja ⚠️**
@@ -37,7 +37,7 @@ Ikuti langkah-langkah berikut untuk menginstal dan menjalankan tools ini di ling
 
 1. **Clone Repository**
    ```bash
-   git clone https://github.com/danzzzzgantengbgt/Arlen-Spam-OTP.git
+   git clone https://github.com/RendzzXs/smsbomv.git
    cd Arlen-Spam-OTP
    ```
 
@@ -65,7 +65,7 @@ Bagi pengguna Android, Anda dapat menjalankan tools ini menggunakan emulator ter
 
 2. **Clone Repository**
    ```bash
-   git clone https://github.com/danzzzzgantengbgt/Arlen-Spam-OTP.git
+   git clone https://github.com/RendzzXs/smsbomv.git
    cd Arlen-Spam-OTP
    ```
 
@@ -139,6 +139,6 @@ Proyek ini dilisensikan di bawah **MIT License**.
 
 <br>
 <div align="center">
-  <b>Dibuat oleh: Aldan & Bantuan AI</b><br>
+  <b>Dibuat oleh: Rendzz & Bantuan AI</b><br>
   <i>Versi: 1.0.0</i>
 </div>
